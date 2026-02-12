@@ -1,0 +1,2 @@
+sample_id,n_cells,counts_mean,counts_median,counts_p10,counts_p90,genes_mean,genes_median,genes_p10,genes_p90
+Kidney_Sample,465534,106.09954,70.0,22.0,219.0,35.386684968230036,32.0,13.0,61.0

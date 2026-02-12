@@ -1,0 +1,27 @@
+# OS / editor
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Large data / binary artifacts
+*.h5ad
+*.h5ads
+*.h5
+*.hdf5
+*.loom
+*.mtx
+*.mtx.gz
+*.npz
+*.npy
+*.parquet
+*.feather
+*.rds
+*.rda
+*.pkl
+*.pickle
+*.zarr/
+*.zarr.zip
+
+# Local data folder (large datasets)
+data/

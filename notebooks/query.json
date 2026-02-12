@@ -1,0 +1,11 @@
+{
+  "studyInfo": "Xenium kidney spatial transcriptomics dataset",
+  "infoTags": {
+    "organ": "kidney",
+    "platform": "10x Xenium"
+  },
+  "clusterLabels": {},
+  "clusterMetadata": {},
+  "markerGenes": {},
+  "nParallelClusters": 1
+}
